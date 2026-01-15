@@ -16,7 +16,7 @@ export default function TodoList(props){
 							</button>
 						</td>
 						<td>
-							<button className='button is-danger' title="Delete">
+							<button className='button is-danger' title="Delete" onClick={() => {props.deleteDeed(item.key)}}>
 								&#9746;
 							</button>
 						</td>

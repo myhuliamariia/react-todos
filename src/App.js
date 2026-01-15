@@ -13,6 +13,11 @@ function App() {
 			setTodos(newTodos);
 		}
 	};
+
+	const deleteDeed = (key) => {
+		setTodos(prev => prev.filter(todo => todo.key !== key));
+	};
+
 	return (
 		<div className='container'>
 			<nav className='navbar is-light'>
@@ -23,7 +28,7 @@ function App() {
 				</div>
 			</nav>
 			<main className='content px-6 py-6'>
-				<TodoList list={todos} setDone={setDone}/>
+				<TodoList list={todos} setDone={setDone} deleteDeed={deleteDeed}/>
 			</main>
 		</div>
 	);
