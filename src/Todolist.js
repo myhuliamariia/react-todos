@@ -11,7 +11,7 @@ export default function TodoList(props){
 							{!item.done && item.title}
 						</td>
 						<td>
-							<button className='button is-success' title='Done' disabled={item.done}>
+							<button className='button is-success' title='Done' disabled={item.done} onClick={() => {props.setDone(item.key)}}>
 								&#128505;
 							</button>
 						</td>
