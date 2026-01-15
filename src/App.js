@@ -1,13 +1,17 @@
-import todos from "./todos";
+import initialTodos from "./todos";
 import TodoList from "./Todolist";
+
+import {useState} from 'react' ;
+
 function App() {
+	const [todos, setTodos] = useState(initialTodos);
 	const setDone = key => {
-		// console.log("before snapshot", structuredClone(todos));
-		const deed = todos.find(current => current.key === key);
-		if(deed){
+		const newTodos = [...todos];
+		const deed = newTodos.find(current=>current.key===key);
+		if (deed) {
 			deed.done = true
+			setTodos(newTodos);
 		}
-		// console.log("after snapshot", structuredClone(todos));
 	};
 	return (
 		<div className='container'>

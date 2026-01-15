@@ -12,7 +12,7 @@ export default function TodoList(props){
 						</td>
 						<td>
 							<button className='button is-success' title='Done' disabled={item.done} onClick={() => {props.setDone(item.key)}}>
-								&#128505;
+								{item.done ? "☑" : "☐"}
 							</button>
 						</td>
 						<td>
