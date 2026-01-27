@@ -68,12 +68,12 @@ export default function TodoAdd(props) {
 
 				<div className="field is-grouped is-grouped-right">
 					<div className="control">
-						<input type="reset" className="button is-warning is-light" value="Cбpoc"/>
+						<input type="reset" className="button is-warning is-light" value="Reset"/>
 					</div>
 
 
 					<div className="control">
-						<input type="submit" className="button is-primary" vаluе="Создать дело"/>
+						<input type="submit" className="button is-primary" value="Create"/>
 					</div>
 				</div>
 
